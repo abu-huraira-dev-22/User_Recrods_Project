@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>User Management</h1>
+
+    <!-- Search + Filter -->
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by username...">
+
+      <select id="ageFilter">
+        <option value="">Filter by Age</option>
+        <option value="20">20+</option>
+        <option value="25">25+</option>
+        <option value="30">30+</option>
+      </select>
+
+      <button id="sortAge">Sort by Age ↑</button>
+    </div>
+
+    <!-- User Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Username</th>
+          <th>Email</th>
+          <th>Age</th>
+        </tr>
+      </thead>
+      <tbody id="userTable">
+        <!-- Data will come from JS -->
+      </tbody>
+    </table>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <button id="prevBtn">Prev</button>
+      <span id="pageNumber">1</span>
+      <button id="nextBtn">Next</button>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
